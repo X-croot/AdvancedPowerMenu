@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">Advanced Power Menu</string>
+    <string name="tile_label">Power Menu</string>
+    <string name="power_menu_title">Power Menu</string>
+
+    <string name="section_root">Root Status</string>
+    <string name="section_auto">Automatic Power Menu</string>
+    <string name="acc_enabled">Active — the menu opens automatically on power press ✓</string>
+    <string name="acc_disabled">Inactive — enable the accessibility service</string>
+    <string name="enable_service">Enable Accessibility Service</string>
+    <string name="auto_hint">Once enabled, long-pressing the power button opens this menu instead of the stock one — even on the lock screen. No extra taps needed.</string>
+    <string name="accessibility_desc">Detects the system power dialog and replaces it with the Advanced Power Menu.</string>
+    <string name="section_theme">Theme</string>
+    <string name="section_general">General</string>
+    <string name="section_actions">Menu Actions</string>
+
+    <string name="root_checking">Checking…</string>
+    <string name="root_ok">Root access granted ✓</string>
+    <string name="root_missing">No root access (grant in Magisk)</string>
+    <string name="root_failed">Command failed. Root access required.</string>
+
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_mono">Monochrome</string>
+
+    <string name="language">Language</string>
+    <string name="haptics">Haptic feedback</string>
+    <string name="preview_menu">Open Power Menu</string>
+
+    <string name="action_power_off">Power Off</string>
+    <string name="action_reboot">Reboot</string>
+    <string name="action_recovery">Recovery</string>
+    <string name="action_bootloader">Bootloader</string>
+    <string name="action_fastboot">Fastboot</string>
+    <string name="action_soft_reboot">Soft Reboot</string>
+    <string name="action_safe_mode">Safe Mode</string>
+    <string name="action_screenshot">Screenshot</string>
+    <string name="action_lock">Lock Screen</string>
+
+    <string name="confirm">Confirm</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm_message">Are you sure you want to continue?</string>
+</resources>

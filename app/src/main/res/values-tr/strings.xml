@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">Gelişmiş Güç Menüsü</string>
+    <string name="tile_label">Güç Menüsü</string>
+    <string name="power_menu_title">Güç Menüsü</string>
+
+    <string name="section_root">Root Durumu</string>
+    <string name="section_auto">Otomatik Güç Menüsü</string>
+    <string name="acc_enabled">Aktif — güç tuşuna basınca menü otomatik açılır ✓</string>
+    <string name="acc_disabled">Kapalı — erişilebilirlik hizmetini etkinleştirin</string>
+    <string name="enable_service">Erişilebilirlik Hizmetini Aç</string>
+    <string name="auto_hint">Etkinleştirdikten sonra güç tuşuna uzun basınca sistemin menüsü yerine bu menü açılır — kilit ekranında bile. Ek dokunuş gerekmez.</string>
+    <string name="accessibility_desc">Sistem güç menüsünü algılar ve Gelişmiş Güç Menüsü ile değiştirir.</string>
+    <string name="section_theme">Tema</string>
+    <string name="section_general">Genel</string>
+    <string name="section_actions">Menü İşlemleri</string>
+
+    <string name="root_checking">Kontrol ediliyor…</string>
+    <string name="root_ok">Root erişimi verildi ✓</string>
+    <string name="root_missing">Root erişimi yok (Magisk\'ten izin verin)</string>
+    <string name="root_failed">Komut başarısız. Root erişimi gerekli.</string>
+
+    <string name="theme_light">Açık</string>
+    <string name="theme_dark">Koyu</string>
+    <string name="theme_mono">Tek Renk</string>
+
+    <string name="language">Dil</string>
+    <string name="haptics">Titreşim geri bildirimi</string>
+    <string name="preview_menu">Güç Menüsünü Aç</string>
+
+    <string name="action_power_off">Kapat</string>
+    <string name="action_reboot">Yeniden Başlat</string>
+    <string name="action_recovery">Recovery</string>
+    <string name="action_bootloader">Bootloader</string>
+    <string name="action_fastboot">Fastboot</string>
+    <string name="action_soft_reboot">Hızlı Yeniden Başlat</string>
+    <string name="action_safe_mode">Güvenli Mod</string>
+    <string name="action_screenshot">Ekran Görüntüsü</string>
+    <string name="action_lock">Ekranı Kilitle</string>
+
+    <string name="confirm">Onayla</string>
+    <string name="cancel">İptal</string>
+    <string name="confirm_message">Devam etmek istediğinize emin misiniz?</string>
+</resources>

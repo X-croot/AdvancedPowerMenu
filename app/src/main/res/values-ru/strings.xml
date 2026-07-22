@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">Расширенное меню питания</string>
+    <string name="tile_label">Меню питания</string>
+    <string name="power_menu_title">Меню питания</string>
+
+    <string name="section_root">Статус Root</string>
+    <string name="section_auto">Автоматическое меню питания</string>
+    <string name="acc_enabled">Активно — меню открывается по кнопке питания ✓</string>
+    <string name="acc_disabled">Выключено — включите службу спец. возможностей</string>
+    <string name="enable_service">Включить службу</string>
+    <string name="auto_hint">После включения долгое нажатие кнопки питания открывает это меню вместо системного — даже на экране блокировки. Без лишних действий.</string>
+    <string name="accessibility_desc">Обнаруживает системное меню питания и заменяет его на Расширенное меню питания.</string>
+    <string name="section_theme">Тема</string>
+    <string name="section_general">Общие</string>
+    <string name="section_actions">Действия меню</string>
+
+    <string name="root_checking">Проверка…</string>
+    <string name="root_ok">Root-доступ предоставлен ✓</string>
+    <string name="root_missing">Нет root-доступа (разрешите в Magisk)</string>
+    <string name="root_failed">Команда не выполнена. Требуется root.</string>
+
+    <string name="theme_light">Светлая</string>
+    <string name="theme_dark">Тёмная</string>
+    <string name="theme_mono">Монохром</string>
+
+    <string name="language">Язык</string>
+    <string name="haptics">Виброотклик</string>
+    <string name="preview_menu">Открыть меню питания</string>
+
+    <string name="action_power_off">Выключить</string>
+    <string name="action_reboot">Перезагрузка</string>
+    <string name="action_recovery">Recovery</string>
+    <string name="action_bootloader">Bootloader</string>
+    <string name="action_fastboot">Fastboot</string>
+    <string name="action_soft_reboot">Мягкая перезагрузка</string>
+    <string name="action_safe_mode">Безопасный режим</string>
+    <string name="action_screenshot">Скриншот</string>
+    <string name="action_lock">Заблокировать экран</string>
+
+    <string name="confirm">Подтвердить</string>
+    <string name="cancel">Отмена</string>
+    <string name="confirm_message">Вы уверены, что хотите продолжить?</string>
+</resources>
